@@ -77,16 +77,22 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:1.2rem
 .logo em{color:var(--teal);font-style:italic;}
 .back{font-family:'Tenor Sans',sans-serif;font-size:.7rem;letter-spacing:.15em;text-decoration:none;color:var(--teal);text-transform:uppercase;}
 
-.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0;background:var(--cream);}
-.hero-img-wrap{background:#dce5db;display:flex;align-items:center;justify-content:center;height:100%;min-height:420px;}
-.hero-img-wrap img{width:100%;height:100%;object-fit:contain;max-height:80vh;}
-.hero-in{padding:3rem 3rem;color:var(--charcoal);}
-.hero-badge{display:inline-block;background:var(--sage);color:var(--linen);font-family:'Tenor Sans',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;padding:.4rem 1rem;border-radius:4px;margin-bottom:1rem;}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:0;background:var(--cream);height:560px;}
+.hero-img-wrap{background:#dce5db;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.hero-img-wrap img{width:100%;height:100%;object-fit:contain;}
+.hero-in{padding:3rem 3.5rem;color:var(--charcoal);display:flex;flex-direction:column;justify-content:center;}
+.hero-badge{display:inline-block;background:var(--sage);color:var(--linen);font-family:'Tenor Sans',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;padding:.4rem 1rem;border-radius:4px;margin-bottom:1rem;width:fit-content;}
 .hero-in h1{font-family:'DM Serif Display',serif;font-size:clamp(2rem,5vw,3.2rem);margin-bottom:.6rem;}
-.hero-in p{font-family:'Shippori Mincho',serif;font-size:1.1rem;color:var(--stone);}
+.hero-in p.hero-loc{font-family:'Shippori Mincho',serif;font-size:1.1rem;color:var(--stone);margin-bottom:1.5rem;}
+.hero-in p.hero-lead{font-size:.9rem;line-height:2;color:#555;max-width:440px;margin-bottom:2rem;}
+.hero-facts{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:2rem;}
+.hero-facts div{text-align:left;}
+.hero-facts .n{font-family:'DM Serif Display',serif;font-size:1.3rem;color:var(--teal);}
+.hero-facts .l{font-family:'Noto Sans JP',sans-serif;font-size:.65rem;color:var(--stone);margin-top:.2rem;}
+.hero-in .btn{align-self:flex-start;}
 @media (max-width:860px){
-  .hero{grid-template-columns:1fr;}
-  .hero-img-wrap{min-height:300px;}
+  .hero{grid-template-columns:1fr;height:auto;}
+  .hero-img-wrap{height:380px;}
 }
 
 .sec{padding:4rem 0;}
@@ -139,7 +145,14 @@ footer{border-top:1px solid var(--sand);padding:2rem;text-align:center;font-size
   <div class="hero-in">
     <span class="hero-badge">2026年12月下旬 OPEN予定</span>
     <h1>E-NA Itoman Zero</h1>
-    <p>沖縄県糸満市 · 一棟貸切民泊</p>
+    <p class="hero-loc">沖縄県糸満市 · 一棟貸切民泊</p>
+    <p class="hero-lead">那覇空港から車で約20分、沖縄らしい商店街にも近い糸満エリアの一棟貸切民泊。ホテルにはないくつろぎと、地元の暮らしを体感できる滞在をお楽しみいただけます。</p>
+    <div class="hero-facts">
+      <div><div class="n">20分</div><div class="l">那覇空港から車で</div></div>
+      <div><div class="n">5名</div><div class="l">最大宿泊人数</div></div>
+      <div><div class="n">徒歩圏</div><div class="l">地元市場が近い</div></div>
+    </div>
+    <a href="#gallery" class="btn">お部屋を見る ↓</a>
   </div>
 </section>
 
@@ -158,7 +171,7 @@ footer{border-top:1px solid var(--sand);padding:2rem;text-align:center;font-size
   </div>
 </section>
 
-<section class="sec" style="padding-top:0;">
+<section class="sec" style="padding-top:0;" id="gallery">
   <div class="wrap">
     <p class="eyebrow">Gallery</p>
     <h2 class="sh">お部屋の様子</h2>
