@@ -124,8 +124,23 @@ body{background:#f8f5f0;color:var(--charcoal);font-family:'Noto Sans JP',sans-se
 .lbtn:hover{color:var(--charcoal);}
 .lsep{color:var(--sand);font-size:.6rem;}
 
+/* ANNOUNCE */
+.announce-bar{position:fixed;top:0;left:0;right:0;z-index:500;height:44px;display:flex;align-items:center;justify-content:center;gap:.8rem;background:linear-gradient(90deg,#e8647a,#f0916f);color:#fff;text-decoration:none;font-family:'Noto Sans JP',sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.02em;padding:0 1rem;overflow:hidden;white-space:nowrap;}
+.announce-bar:hover{filter:brightness(1.06);}
+.announce-pic{width:28px;height:28px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.8);flex-shrink:0;}
+.announce-tag{background:rgba(255,255,255,.25);padding:.15rem .55rem;border-radius:999px;font-size:.62rem;letter-spacing:.1em;font-weight:700;flex-shrink:0;}
+.announce-arrow{flex-shrink:0;transition:transform .25s;}
+.announce-bar:hover .announce-arrow{transform:translateX(4px);}
+.announce-short{display:none;}
+@media(max-width:600px){
+  .announce-bar{font-size:.68rem;gap:.5rem;padding:0 .7rem;}
+  .announce-full{display:none;}
+  .announce-short{display:inline;}
+  .announce-pic{width:22px;height:22px;}
+}
+
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:400;display:flex;justify-content:space-between;align-items:center;padding:0 3rem;height:64px;background:rgba(248,245,240,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--sand);transition:background .3s;}
+nav{position:fixed;top:44px;left:0;right:0;z-index:400;display:flex;justify-content:space-between;align-items:center;padding:0 3rem;height:64px;background:rgba(248,245,240,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--sand);transition:background .3s;}
 nav.sc{background:rgba(248,245,240,.98);}
 .logo{font-family:'DM Serif Display',serif;font-size:1.6rem;letter-spacing:.06em;color:#1a1a1a;text-decoration:none;display:flex;align-items:center;gap:.5rem;white-space:nowrap;}
 .logo-text{display:inline;}
@@ -492,7 +507,7 @@ body.enlang .jai{display:none;}body.enlang .eni{display:inline;}
     border-bottom:1px solid rgba(0,0,0,.08);
     padding:0;
     position:sticky;
-    top:60px;
+    top:104px;
     z-index:900;
     gap:0;
   }
@@ -543,6 +558,13 @@ iframe.goog-te-banner-frame{display:none!important;}
 </style>
 </head>
 <body>
+<a href="itoman.html" class="announce-bar">
+  <span class="announce-tag">NEW</span>
+  <img src="images/itoman/hero.jpg" alt="" class="announce-pic">
+  <span class="announce-full">🌺 沖縄・糸満に新物件「E-NA Itoman Zero」2026年12月下旬OPEN予定</span>
+  <span class="announce-short">🌺 沖縄・糸満 新物件 12月OPEN</span>
+  <span class="announce-arrow">今すぐチェック →</span>
+</a>
 <div class="grain"></div>
 <div class="cursor" id="cr"></div>
 <div class="cursor-f" id="cf"></div>
